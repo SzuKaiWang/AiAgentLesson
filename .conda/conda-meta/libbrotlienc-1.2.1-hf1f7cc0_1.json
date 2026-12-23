@@ -1,0 +1,65 @@
+{
+  "build": "hf1f7cc0_1",
+  "build_number": 1,
+  "depends": [
+    "__osx >=12.1",
+    "libbrotlicommon 1.2.1 h8a0d2c3_1"
+  ],
+  "indexed_timestamp": 1793802797170,
+  "license": "MIT",
+  "license_family": "MIT",
+  "md5": "bbe6b7fcfb2560b8ff14dbe875877ef8",
+  "name": "libbrotlienc",
+  "sha256": "80125a4f7e561f69a0eb3b83634f6a7519460b71448b7f7e8bd4930cae036ebb",
+  "size": 296042,
+  "subdir": "osx-arm64",
+  "timestamp": 1793802797170,
+  "version": "1.2.1",
+  "fn": "libbrotlienc-1.2.1-hf1f7cc0_1.conda",
+  "url": "https://repo.anaconda.com/pkgs/main/osx-arm64/libbrotlienc-1.2.1-hf1f7cc0_1.conda",
+  "channel": "https://repo.anaconda.com/pkgs/main/",
+  "extracted_package_dir": "/Users/oscarwang/Library/Caches/rattler/cache/pkgs/libbrotlienc-1.2.1-hf1f7cc0_1",
+  "requested_specs": [],
+  "files": [
+    "lib/libbrotlienc.1.2.1.dylib",
+    "lib/libbrotlienc.1.dylib",
+    "lib/libbrotlienc.dylib",
+    "lib/pkgconfig/libbrotlienc.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libbrotlienc.1.2.1.dylib",
+        "path_type": "hardlink",
+        "sha256": "3b702554a77f1e71744073787d8490a1f294f1dd57b3034a326f1b647e772360",
+        "size_in_bytes": 755328
+      },
+      {
+        "_path": "lib/libbrotlienc.1.dylib",
+        "path_type": "softlink",
+        "sha256": "3b702554a77f1e71744073787d8490a1f294f1dd57b3034a326f1b647e772360",
+        "size_in_bytes": 755328
+      },
+      {
+        "_path": "lib/libbrotlienc.dylib",
+        "path_type": "softlink",
+        "sha256": "3b702554a77f1e71744073787d8490a1f294f1dd57b3034a326f1b647e772360",
+        "size_in_bytes": 755328
+      },
+      {
+        "_path": "lib/pkgconfig/libbrotlienc.pc",
+        "path_type": "hardlink",
+        "sha256": "84968b81251a004bcf21e61aed7e896ff8b024f3b2ffc2b5545ac9fb80cbfebf",
+        "sha256_in_prefix": "b9b3a7c7ed14d72f11309a9ef50377fd1b0f6db5270dc5fb3ecfae3b96a328f0",
+        "size_in_bytes": 391,
+        "file_mode": "text",
+        "prefix_placeholder": "/Users/ec2-user/croot/brotli-split_1793802723377/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/oscarwang/Library/Caches/rattler/cache/pkgs/libbrotlienc-1.2.1-hf1f7cc0_1",
+    "type": 1
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "build": "py313hca03da5_0",
+  "build_number": 0,
+  "depends": [
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313"
+  ],
+  "indexed_timestamp": 1793712096109,
+  "license": "BSD-3-Clause",
+  "license_family": "BSD",
+  "md5": "d42648b9d987d1473ba5494698cefb98",
+  "name": "python-fastjsonschema",
+  "sha256": "e30dab75ecb90434bfd7a28976f70e14d19e586539ba9260364f6a122f88b7dc",
+  "size": 272503,
+  "subdir": "osx-arm64",
+  "timestamp": 1793712096109,
+  "version": "2.22.3",
+  "fn": "python-fastjsonschema-2.22.3-py313hca03da5_0.conda",
+  "url": "https://repo.anaconda.com/pkgs/main/osx-arm64/python-fastjsonschema-2.22.3-py313hca03da5_0.conda",
+  "channel": "https://repo.anaconda.com/pkgs/main/",
+  "extracted_package_dir": "/Users/oscarwang/Library/Caches/rattler/cache/pkgs/python-fastjsonschema-2.22.3-py313hca03da5_0",
+  "requested_specs": [],
+  "files": [
+    "lib/python3.13/site-packages/fastjsonschema/__init__.py",
+    "lib/python3.13/site-packages/fastjsonschema/__main__.py",
+    "lib/python3.13/site-packages/fastjsonschema/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/fastjsonschema/__pycache__/__main__.cpython-313.pyc",
+    "lib/python3.13/site-packages/fastjsonschema/__pycache__/draft04.cpython-313.pyc",
+    "lib/python3.13/site-packages/fastjsonschema/__pycache__/draft06.cpython-313.pyc",
+    "lib/python3.13/site-packages/fastjsonschema/__pycache__/draft07.cpython-313.pyc",
+    "lib/python3.13/site-packages/fastjsonschema/__pycache__/draft2019.cpython-313.pyc",
+    "lib/python3.13/site-packages/fastjsonschema/__pycache__/exceptions.cpython-313.pyc",
+    "lib/python3.13/site-packages/fastjsonschema/__pycache__/generator.cpython-313.pyc",
+    "lib/python3.13/site-packages/fastjsonschema/__pycache__/indent.cpython-313.pyc",
+    "lib/python3.13/site-packages/fastjsonschema/__pycache__/ref_resolver.cpython-313.pyc",
+    "lib/python3.13/site-packages/fastjsonschema/__pycache__/version.cpython-313.pyc",
+    "lib/python3.13/site-packages/fastjsonschema/draft04.py",
+    "lib/python3.13/site-packages/fastjsonschema/draft06.py",
+    "lib/python3.13/site-packages/fastjsonschema/draft07.py",
+    "lib/python3.13/site-packages/fastjsonschema/draft2019.py",
+    "lib/python3.13/site-packages/fastjsonschema/exceptions.py",
+    "lib/python3.13/site-packages/fastjsonschema/generator.py",
+    "lib/python3.13/site-packages/fastjsonschema/indent.py",
+    "lib/python3.13/site-packages/fastjsonschema/py.typed",
+    "lib/python3.13/site-packages/fastjsonschema/ref_resolver.py",
+    "lib/python3.13/site-packages/fastjsonschema/version.py",
+    "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/METADATA",
+    "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/RECORD",
+    "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/WHEEL",
+    "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/licenses/AUTHORS",
+    "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/licenses/LICENSE",
+    "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/top_level.txt"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "23176d66f78c9a3823f391c1a992e453f871be63586ca19e14c4ffb57ed250ee",
+        "size_in_bytes": 13430
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "e217dddb7a6bcf199073c5632f47d4b1bb2bbef03bde02761c334f80b2c57402",
+        "size_in_bytes": 312
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "6954a2869d1328672369f131c2d43b14fc3ddcaf30626091aad1e96e142af5d3",
+        "size_in_bytes": 12810
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/__pycache__/__main__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "6bc47d2f739c68bbfd4fe3f92aad34db14d51b8dccc662ba688b090c490894fa",
+        "size_in_bytes": 796
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/__pycache__/draft04.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "32b595480dc4a6e6e22827c6b4c59195dc4836e0236aa600ed0b54d3e9faf323",
+        "size_in_bytes": 46461
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/__pycache__/draft06.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "94370c6733ac1f51ef6e982330fc1dfb4a14ebb96d4bf355b0dc6bc3bbab9ac2",
+        "size_in_bytes": 13634
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/__pycache__/draft07.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "958d96281f4897cd41efbb6895f1d4be55816ed87f2ef9289119c4c6d8bba0ce",
+        "size_in_bytes": 7132
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/__pycache__/draft2019.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "5891b7f8492914e4732f01f4f2e789f8a728337d46631e7016db9763e6b21c19",
+        "size_in_bytes": 771
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/__pycache__/exceptions.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "7105a63e9e6cbe29899371d5aafffd8d5eb27ce40d1e2570d32f5950a94f415c",
+        "size_in_bytes": 4236
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/__pycache__/generator.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "32dcd136e84c26924bc04f4c56a331381afc4e93358557687998d2a149a096a5",
+        "size_in_bytes": 21673
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/__pycache__/indent.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "3bb5c58dbe6d4387b35f550df0675214045190da20bd8f3e764c94d6c1dd0412",
+        "size_in_bytes": 2472
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/__pycache__/ref_resolver.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "8b6f2538723207e6d31328b95de995a7c5c230ae2bf925e88f4df01c586db206",
+        "size_in_bytes": 11123
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/__pycache__/version.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "c7e6b737fd69469613a33f2e312c67c1ecc0632181d6b0d318c87fa35ac06a83",
+        "size_in_bytes": 174
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/draft04.py",
+        "path_type": "hardlink",
+        "sha256": "a2996990106d80f8e4b5d0ad8e997a5684f38f50f23d094dd2c49fd449542dc6",
+        "size_in_bytes": 34639
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/draft06.py",
+        "path_type": "hardlink",
+        "sha256": "c1cfdaedb1870f777d374c2d77d677fa5b433cd1c814028ff57c7646e137de6e",
+        "size_in_bytes": 9603
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/draft07.py",
+        "path_type": "hardlink",
+        "sha256": "9ca0102a7bba3b3ca143eb5fd22a54214dc0648307f44cbcd90325f20b703cd8",
+        "size_in_bytes": 5074
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/draft2019.py",
+        "path_type": "hardlink",
+        "sha256": "28732d8a5b6866e3b86fd9c2a899b328c816d31c28f4f4ce291dd0670ca866a9",
+        "size_in_bytes": 541
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "ac8a1a81ca495500f0640e2178282bc4221e6622dc5be26e8799d3de83232715",
+        "size_in_bytes": 2306
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/generator.py",
+        "path_type": "hardlink",
+        "sha256": "ca2d520bbdf51849b5ea96417c91785fbfc92077efae10189f19e0d5de9c30cb",
+        "size_in_bytes": 16822
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/indent.py",
+        "path_type": "hardlink",
+        "sha256": "6c2aaac7022acab03838c691440ee042d8cf93dc1ce2906b804f49bdb2aae31b",
+        "size_in_bytes": 1603
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/ref_resolver.py",
+        "path_type": "hardlink",
+        "sha256": "5b7fe9beddf31838810384acee0e7ca90c5f61673969b7e226a9729c929ba10f",
+        "size_in_bytes": 7444
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema/version.py",
+        "path_type": "hardlink",
+        "sha256": "ae1042b0ea2cbd5882f716c6647026acb2a274e4fa6477c3c194d52caffa17e4",
+        "size_in_bytes": 19
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "89efd1044f18a61988fcd02eed0d1e307e5d2027f2c43aac1068e1463afca3b7",
+        "size_in_bytes": 2117
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "0b5880c2d4a6d3222773ef8dcaa14ac50a6b7be21210390d07aa711332a86443",
+        "size_in_bytes": 2450
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+        "size_in_bytes": 91
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "0018bd05fd0813c82edbf7fcdb609380d1d10d2e6cc54715af5b9eef657d4d74",
+        "size_in_bytes": 96
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/licenses/AUTHORS",
+        "path_type": "hardlink",
+        "sha256": "3325516643a004650c147dd9e220bb579476d89ea4c694883ba1f2dbb0597b8f",
+        "size_in_bytes": 353
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "9ccddf69eb3998a60148debe85b94c5afed53691b6474692e78abcc0a0e544f1",
+        "size_in_bytes": 1518
+      },
+      {
+        "_path": "lib/python3.13/site-packages/fastjsonschema-2.22.3.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "f1141c3c31575c764a76e4e3833ba0a4f356df3223c454f46b14e1e14b13ea01",
+        "size_in_bytes": 15
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/oscarwang/Library/Caches/rattler/cache/pkgs/python-fastjsonschema-2.22.3-py313hca03da5_0",
+    "type": 1
+  }
+}

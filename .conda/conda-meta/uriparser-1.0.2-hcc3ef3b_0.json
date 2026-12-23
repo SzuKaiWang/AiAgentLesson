@@ -1,0 +1,134 @@
+{
+  "build": "hcc3ef3b_0",
+  "build_number": 0,
+  "depends": [
+    "__osx >=12.1"
+  ],
+  "indexed_timestamp": 1788175154819,
+  "license": "BSD-3-Clause",
+  "license_family": "BSD",
+  "md5": "897ce49bd61d7a2ccc9944068c1dfa65",
+  "name": "uriparser",
+  "sha256": "492201cc1ec979469ac459e1c3d08551b295fe24d5356669280025492472e6b0",
+  "size": 59091,
+  "subdir": "osx-arm64",
+  "timestamp": 1788175154819,
+  "version": "1.0.2",
+  "fn": "uriparser-1.0.2-hcc3ef3b_0.conda",
+  "url": "https://repo.anaconda.com/pkgs/main/osx-arm64/uriparser-1.0.2-hcc3ef3b_0.conda",
+  "channel": "https://repo.anaconda.com/pkgs/main/",
+  "extracted_package_dir": "/Users/oscarwang/Library/Caches/rattler/cache/pkgs/uriparser-1.0.2-hcc3ef3b_0",
+  "requested_specs": [],
+  "files": [
+    "include/uriparser/Uri.h",
+    "include/uriparser/UriBase.h",
+    "include/uriparser/UriDefsAnsi.h",
+    "include/uriparser/UriDefsConfig.h",
+    "include/uriparser/UriDefsUnicode.h",
+    "include/uriparser/UriIp4.h",
+    "lib/cmake/uriparser-1.0.2/uriparser-config-version.cmake",
+    "lib/cmake/uriparser-1.0.2/uriparser-config.cmake",
+    "lib/cmake/uriparser-1.0.2/uriparser-release.cmake",
+    "lib/cmake/uriparser-1.0.2/uriparser.cmake",
+    "lib/liburiparser.1.2.2.dylib",
+    "lib/liburiparser.1.dylib",
+    "lib/liburiparser.dylib",
+    "lib/pkgconfig/liburiparser.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/uriparser/Uri.h",
+        "path_type": "hardlink",
+        "sha256": "01d7ea78c6c7b61057eb117e4ecc0e6529126d6255c59ae30b850d4003c133f4",
+        "size_in_bytes": 86173
+      },
+      {
+        "_path": "include/uriparser/UriBase.h",
+        "path_type": "hardlink",
+        "sha256": "65e82cf768ee16449738e66a05047c88679fc930fa5bbc69b3d8a7cf50a36038",
+        "size_in_bytes": 15170
+      },
+      {
+        "_path": "include/uriparser/UriDefsAnsi.h",
+        "path_type": "hardlink",
+        "sha256": "d4262acd6b5e09863aae420954b0a9010e127e75d13468094e34ff5ffbb51aca",
+        "size_in_bytes": 2579
+      },
+      {
+        "_path": "include/uriparser/UriDefsConfig.h",
+        "path_type": "hardlink",
+        "sha256": "b3471b1e954a431b299f714fab628a4e3f62fbe3311845a5b79391fed24dd5b2",
+        "size_in_bytes": 3364
+      },
+      {
+        "_path": "include/uriparser/UriDefsUnicode.h",
+        "path_type": "hardlink",
+        "sha256": "fc98cffbfa90df8664aef6cb990b8a44a106bb63d2da826209f55817f8970934",
+        "size_in_bytes": 2596
+      },
+      {
+        "_path": "include/uriparser/UriIp4.h",
+        "path_type": "hardlink",
+        "sha256": "79a236c84df63f75d39ad25c23aff5a4be11475d364da18b2918db908728a176",
+        "size_in_bytes": 3735
+      },
+      {
+        "_path": "lib/cmake/uriparser-1.0.2/uriparser-config-version.cmake",
+        "path_type": "hardlink",
+        "sha256": "e7d10b15543fa9020e168c1ccc488e884c632e6749fd203fbe2e99c4101cfbf4",
+        "size_in_bytes": 1861
+      },
+      {
+        "_path": "lib/cmake/uriparser-1.0.2/uriparser-config.cmake",
+        "path_type": "hardlink",
+        "sha256": "1b42cd2585f34dc067d677665cfe4223140b3e4b0f8622137a8f5bc6646eec17",
+        "size_in_bytes": 3068
+      },
+      {
+        "_path": "lib/cmake/uriparser-1.0.2/uriparser-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "67e85b5ca9bea121b8df7a5bfa5a2b0b40ec51ddfc8c9061d0faede8ad959995",
+        "size_in_bytes": 905
+      },
+      {
+        "_path": "lib/cmake/uriparser-1.0.2/uriparser.cmake",
+        "path_type": "hardlink",
+        "sha256": "78148edeee41e92e6cb3f4e4b91b246513a53b5d82e7e0d206d898a1989ccb67",
+        "size_in_bytes": 4135
+      },
+      {
+        "_path": "lib/liburiparser.1.2.2.dylib",
+        "path_type": "hardlink",
+        "sha256": "3fb7fc200c9c1f1e5aee014392fd9bfa3ff5595ad6d1b05a0fc4178382727da1",
+        "size_in_bytes": 165728
+      },
+      {
+        "_path": "lib/liburiparser.1.dylib",
+        "path_type": "softlink",
+        "sha256": "3fb7fc200c9c1f1e5aee014392fd9bfa3ff5595ad6d1b05a0fc4178382727da1",
+        "size_in_bytes": 165728
+      },
+      {
+        "_path": "lib/liburiparser.dylib",
+        "path_type": "softlink",
+        "sha256": "3fb7fc200c9c1f1e5aee014392fd9bfa3ff5595ad6d1b05a0fc4178382727da1",
+        "size_in_bytes": 165728
+      },
+      {
+        "_path": "lib/pkgconfig/liburiparser.pc",
+        "path_type": "hardlink",
+        "sha256": "4fc85d70c8673bb734f63d9018dfa96c928fcd0f396dcd532a3618ded1a3e9e1",
+        "sha256_in_prefix": "a378a1e1a1059a7811f97b6c3d9e5137a70584c5bd20a289289516da54320c4c",
+        "size_in_bytes": 312,
+        "file_mode": "text",
+        "prefix_placeholder": "/Users/ec2-user/croot/uriparser_1788175115749/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/oscarwang/Library/Caches/rattler/cache/pkgs/uriparser-1.0.2-hcc3ef3b_0",
+    "type": 1
+  }
+}
